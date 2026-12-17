@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linn Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><b>Linn Social</b><span id="who"></span><button id="lang"></button><button id="logout" hidden data-t="logout"></button></header>
+
+  <form id="auth">
+    <input id="name" maxlength="30" autocomplete="username" required>
+    <input id="password" type="password" minlength="6" autocomplete="current-password" required>
+    <button value="login" data-t="login"></button>
+    <button value="register" data-t="register"></button>
+    <p id="error"></p>
+  </form>
+
+  <main id="app" hidden>
+    <p id="status"></p>
+    <section id="posts"></section>
+    <section id="chats" hidden></section>
+    <section id="videos" hidden></section>
+    <form id="composer"><input id="text" maxlength="1000" autocomplete="off" required><button data-t="send"></button></form>
+    <nav>
+      <button data-tab="posts" data-t="posts" class="on"></button>
+      <button data-tab="chats" data-t="chats"></button>
+      <button data-tab="videos" data-t="videos"></button>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
